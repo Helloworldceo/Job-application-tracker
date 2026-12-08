@@ -1,0 +1,34 @@
+{
+ "headline": "Overseas Energy Storage Solutions Engineer · Pre-sales (PV · BESS · EV Charging)",
+ "summary": "Solution and pre-sales technical engineer with hands-on overseas experience in EV charging, energy storage and microgrids, plus an MSc in Software Engineering (USTC) focused on PV-BESS feasibility. I scope systems with customers on site, design PV + BESS + charging solutions, and present them to executives and government officials. Fluent English, Chinese (HSK 4), French (B1); native Amharic and Afaan Oromoo. Available immediately; open to overseas travel and relocation.",
+ "star_bullets": [
+  "Overseas pre-sales technical support for EV charging and new-energy solutions: product presentations, site inspections and customised designs on trips to Kenya and Ethiopia.",
+  "Scoped on-grid and off-grid systems spanning AC/DC chargers, energy storage, microgrids, PV, wind, VPP, edge computing and cloud platforms.",
+  "Built relationships with CEOs, CTOs, CFOs and government officials; hosted international client delegations and site tours of delivered projects."
+ ],
+ "projects": [
+  "energy",
+  "iams",
+  "rl",
+  "maze",
+  "sql"
+ ],
+ "skills": [
+  [
+   "Energy systems",
+   "PV · BESS (on-grid, off-grid) · microgrids · EV charging AC/DC · VPP · PV-BESS feasibility & sizing"
+  ],
+  [
+   "Pre-sales",
+   "Solution design · technical proposals · site surveys · customer presentations · executive stakeholder management"
+  ],
+  [
+   "Software & AI",
+   "Python · SQL · LangChain · multi-agent LLM · RL energy management · dashboards (Streamlit)"
+  ],
+  [
+   "Markets",
+   "East Africa (Kenya, Ethiopia) · China · international delegations"
+  ]
+ ]
+}
