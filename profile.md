@@ -20,9 +20,10 @@
 - **Experience:**
   - Solution Engineer & Pre-sales Technical Engineer, New Energy & EV Charging — Star Charge (2025–2026). Always give both titles on forms and letters.
   - Freelance Full-Stack Developer & IT Tutor (2019–2025)
+  - Innovation & Entrepreneurship Program, Tsinghua University (2021): Innovation & Entrepreneurship in the Digital Economy; Global Summer School: Innovation for SDG; Tsinghua Innovation Recognition; Blockchain & Digital Economy certificate. Always include on CVs.
   - Teaching Assistant, International Student Office — Changzhou University (2020–2023)
 - **Skills:** Python, TypeScript, Java, JavaScript, C/C++, SQL · LangChain, LangGraph, RAG, agents, RAGAS, RL · prompt-injection red-teaming, OWASP, Scapy, TLS · React, Next.js, Node.js, FastAPI, Spring Boot · PostgreSQL, Redis, Docker, Linux, Git · EV charging, BESS, PV, microgrids, VPP
-- **Key projects:** IAMS (MSc thesis, multi-agent PV-BESS decision support), AI-Agent-Red-Team, Prompt Injection Scanner, RAG Assistant, vpn-fleet-manager, SQL Data Analyst Assistant, RL Solar-Battery Energy Management, MovieTracker / helloworldEdu
+- **Key projects:** IAMS (MSc thesis, multi-agent PV-BESS decision support), AI-Agent-Red-Team, Prompt Injection Scanner, RAG Assistant, vpn-fleet-manager, SQL Data Analyst Assistant, RL Solar-Battery Energy Management, MovieTracker / helloworldEdu, Maze Robot (3rd Prize, World Vocational College Skills Competition; always include)
 - **Gaps that came up:** Kubernetes, Ansible, C#, Angular; no formal English test score
 
 ## Rule for every application (set by me, 2026-12-08)
