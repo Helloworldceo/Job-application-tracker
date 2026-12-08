@@ -1,0 +1,14 @@
+Dear Unisys Hiring Team,
+
+I am applying for the AI Engineer, Generative AI and LLMs role in Milton Keynes. I hold an MSc in Software Engineering from the University of Science and Technology of China and have built several generative AI applications that are public on GitHub.
+
+My work covers the core of this role. I built a RAG assistant that gives grounded answers with inline citations, a natural-language-to-SQL analyst, and an agent that schedules and sends emails from plain-English requests, using LangChain, LangGraph, FastAPI, React and PostgreSQL, deployed with Docker. My MSc thesis is a multi-agent system that produces feasibility reports for solar and battery projects.
+
+I also test what I build. My open-source AI-Agent-Red-Team project attacks tool-calling and RAG agents, and my Prompt Injection Scanner checks prompts against 22 payload types. That gives me a practical grounding in the AI security and governance concerns your posting lists.
+
+From 2025 to 2026 I was a Solution Engineer and Pre-sales Technical Engineer at Star Charge, working with senior client stakeholders on projects in Kenya and Ethiopia. That client-facing experience fits a services company like Unisys. I would need visa sponsorship, and I am available immediately and ready to relocate.
+
+Thank you for your time. I would welcome a conversation.
+
+Sincerely,
+Dawit (David) Abdisa

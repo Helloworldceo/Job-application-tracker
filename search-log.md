@@ -23,6 +23,11 @@ Newest first. Add a dated entry after every search session.
   - Unisys - AI Engineer, Generative AI & LLMs (Milton Keynes, UK; 2-4 yrs; holds UK sponsor licence). Posted 2026-11-26. https://huntukvisasponsors.com/job/ai-engineer-generative-ai-llms-g5q8jpb2rnef
 - Stretch / later: Veracode AI Security Engineer (US remote, 3+ yrs, posted 2026-12-05); Anthropic Red Team Engineer, Safeguards (SF/NYC, posted 2026-12-04); agent harness engineer, global e-commerce, Shanghai via Randstad (3+ yrs).
 - Not open to me: Handshake AI Red Teamer (US only); Mercor red-team/agent contracts (US/EU only); ML6 Junior AI Engineer (no sponsorship, already known).
+- Application session (2026-12-08): tailored CVs made for every shortlisted role (cv/tailored/, generator in cv/tailored/src/).
+  - Binance: form filled in the Claude browser; DJ to attach CV + submit (reCAPTCHA).
+  - Crypto.com AI Security Engineer: NO LONGER LISTED on jobs.lever.co/crypto - closed. Only other AI role there (AI Engineer, Trading Ops, HK) needs 3+ yrs trading/risk - skipped.
+  - thatgamecompany: real form is Ashby https://jobs.ashbyhq.com/thatgamecompany/d047829e-50aa-4b39-8b9a-f099b6215431/application - filled; DJ to upload CV + cover letter PDF and submit. Compensation entered as 400000 (CNY/yr).
+  - Unisys: Workday (REQ577308) needs a candidate account - DJ must create it.
 - Salary targets (early career, MSc): Shanghai CNY 350-450k/yr (Suzhou ~10-20% lower); Singapore SGD 6,000-7,500/month; Germany/NL EUR 55-70k (Blue Card floor for recent grads EUR 45,934); UK at or above GBP 54,700 sponsor threshold for SOC 2134.
 
 ## 2026-11-27

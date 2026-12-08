@@ -1,0 +1,14 @@
+Dear thatgamecompany Team,
+
+I am applying for the Full-stack Engineer (AI application focused) role in Shanghai. I build LLM applications end to end, and I speak English and Chinese, as the role requires.
+
+Your posting names LangChain, LangGraph, RAG and vector databases. I use all of them. I built a RAG assistant that answers from uploaded documents with inline citations (ChromaDB, evaluated with RAGAS), a natural-language-to-SQL analyst with charts and AI summaries, and an agent that turns plain-English reminders into scheduled emails. My MSc thesis at the University of Science and Technology of China is a multi-agent decision-support system built with Dify.
+
+On the full-stack side, I worked freelance from 2019 to 2025 building web products, including Ethioweb.net and live Next.js/TypeScript apps such as MovieTracker and helloworldEdu. I deploy with FastAPI, Docker and Git, and I weigh token limits, latency and cost when choosing models.
+
+I also care about making AI features safe. I maintain an open-source red-teaming project for agents, which helps me design features that hold up against misuse by players.
+
+I am available immediately and would love to help build AI features for your games. Thank you for considering my application.
+
+Sincerely,
+Dawit (David) Abdisa
