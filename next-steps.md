@@ -17,6 +17,7 @@
 - [ ] Look up the Dutch kennismigrant (skilled migrant) salary threshold for under-30s before any ASML Eindhoven interview.
 
 ## Possible next applications
+- **Energy shortlist from 2026-12-08:** NTU Agentic AI for Energy Systems (Singapore), Tianshun storage solutions (Shenzhen, no exp. needed), GoodWe (Suzhou), Deye (Shanghai), Sungrow EVC pre-sales (Munich), CATL (Ningde). Details in search-log.md.
 - **Shortlist from 2026-12-08 (apply in this order):** Binance AI Intrusion Detection Engineer, Crypto.com AI Security Engineer, thatgamecompany Full-stack AI Engineer (Shanghai), Unisys AI Engineer (UK). Links and salary asks in search-log.md.
 - TranscribeMe sign-up (paused by me; open worldwide).
 - ASML — YieldStar C# Software Engineer, Linkou (2–3 yrs, hybrid).

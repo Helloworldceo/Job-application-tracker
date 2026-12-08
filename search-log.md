@@ -2,6 +2,18 @@
 
 Newest first. Add a dated entry after every search session.
 
+## 2026-12-08 (energy: overseas storage / EV-charging pre-sales, energy + AI)
+- Shortlist (not applied yet):
+  - NTU Singapore (ERI@N) - Research Engineer II, Agentic AI for Energy Systems. Singapore. 3-5 yrs SWE incl. shipped LLM apps; LLM agents, RAG, evals; energy domain a plus. Posted 2026-11-25. Exact match to IAMS thesis. https://jobrxiv.org/job/research-engineer-ii-ai-engineering-agentic-ai-for-energy-systems/
+  - 天顺智慧能源 Tianshun Smart Energy - 海外储能解决方案工程师, Shenzhen Nanshan. No experience required, fluent English, 16-22k RMB/month. Updated 2026-12-04. https://www.liepin.com/job/1984490723.shtml
+  - 固德威 GoodWe - 海外储能解决方案工程师, Suzhou Huqiu. 3-5 yrs, 18-30k x15, English + Mandarin, French/Spanish preferred (my French B1 helps). Updated mid-Oct. https://www.liepin.com/job/1986014819.shtml
+  - 德业储能 Deye Storage - 海外储能解决方案工程师, Shanghai Changning. 2+ yrs, 20-30k x14, English working language, C&I + utility BESS pre-sales/bids. Updated Oct. https://www.liepin.com/job/1984011853.shtml
+  - Sungrow EMEA - EVC Pre-Sales Solution Engineer, Munich. English C1, German a plus, 3+ yrs pre-sales (1 overseas), OCPP. Posted 2026-08-25, may be closed; visa not stated. https://sungrow-emea.jobs.personio.com/job/2767664
+  - 宁德时代 CATL - overseas storage solution engineer, Ningde. 1-3 yrs, 18-25k x16. Page blocked; open via Liepin app. https://www.liepin.com/job/1986295515.shtml
+- Skipped: 幂一技术 Suzhou storage pre-sales (5+ yrs, hiring paused); 天能/长城开发 Suzhou (3+ yrs, lower fit); Huawei Ethiopia (Sept deadline, telecom roles).
+- Liepin: job pages readable; China roles need the employer to sponsor a work permit change for a foreigner - ask HR early.
+- Energy pre-sales pay in China: about 16-30k RMB/month x14-16 (~250k-450k/yr). Ask 25k+ x14.
+
 ## 2026-12-08 (AI engineering, AI security, energy; open to relocation)
 - Profile rebuilt from GitHub + portfolio (LinkedIn blocks automated reading). Target: early-career AI engineer / AI security; open to relocation.
 - Shortlist (not applied yet, cover letters drafted in the Claude doc "DJ job applications: cover letters"):
