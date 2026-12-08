@@ -25,6 +25,16 @@
 - **Key projects:** IAMS (MSc thesis, multi-agent PV-BESS decision support), AI-Agent-Red-Team, Prompt Injection Scanner, RAG Assistant, vpn-fleet-manager, SQL Data Analyst Assistant, RL Solar-Battery Energy Management, MovieTracker / helloworldEdu
 - **Gaps that came up:** Kubernetes, Ansible, C#, Angular; no formal English test score
 
+## Rule for every application (set by me, 2026-12-08)
+
+Every application gets:
+1. A CV tailored to that job (saved in `cv/tailored/`, named `<Company>_<Role>.pdf`).
+2. LinkedIn: https://www.linkedin.com/in/helloworldceo
+3. GitHub: https://github.com/Helloworldceo
+4. Portfolio: https://dawit-abdisa.netlify.app/
+
+Put the three links in the form's link fields, and in the cover letter if there are no link fields.
+
 ## Standard answers used on application forms
 
 | Question | Answer |
