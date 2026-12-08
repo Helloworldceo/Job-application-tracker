@@ -18,7 +18,7 @@
 - **Title:** Software & AI Engineer · AI & Network Security
 - **Education:** MSc Software Engineering, USTC (CSC Scholar, 2023–2026) · BSc Computer Science, Changzhou University (GPA 4.7/5, 2019–2023) · Tsinghua summer programmes (2021)
 - **Experience:**
-  - Solution Engineer, New Energy & EV Charging — Star Charge (2025–2026)
+  - Solution Engineer & Pre-sales Technical Engineer, New Energy & EV Charging — Star Charge (2025–2026). Always give both titles on forms and letters.
   - Freelance Full-Stack Developer & IT Tutor (2019–2025)
   - Teaching Assistant, International Student Office — Changzhou University (2020–2023)
 - **Skills:** Python, TypeScript, Java, JavaScript, C/C++, SQL · LangChain, LangGraph, RAG, agents, RAGAS, RL · prompt-injection red-teaming, OWASP, Scapy, TLS · React, Next.js, Node.js, FastAPI, Spring Boot · PostgreSQL, Redis, Docker, Linux, Git · EV charging, BESS, PV, microgrids, VPP
