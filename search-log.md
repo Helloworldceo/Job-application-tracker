@@ -2,6 +2,17 @@
 
 Newest first. Add a dated entry after every search session.
 
+## 2026-12-08 (AI engineering, AI security, energy; open to relocation)
+- Profile rebuilt from GitHub + portfolio (LinkedIn blocks automated reading). Target: early-career AI engineer / AI security; open to relocation.
+- Shortlist (not applied yet, cover letters drafted in the Claude doc "DJ job applications: cover letters"):
+  - Binance - AI Intrusion Detection Engineer (HK/SG/JP/TW/AU, remote-first; Master's, 1-3 yrs, LLM agents + security, Python/Java). Posted 2026-12-07. Best fit. https://job-boards.eu.greenhouse.io/binance/jobs/5040880101
+  - Crypto.com - AI Security Engineer (HK/SG/mainland China; LLMs, prompt injection, RAG risks). https://nodeflair.com/jobs/crypto-com-ai-security-engineer-498002
+  - thatgamecompany - Full-stack Engineer, AI applications (Shanghai; 2+ yrs, LangChain/LangGraph, RAG, English + Chinese). https://standout.work/jobs/full-stack-engineer-ai-application-focused-china-at-thatgamecompany
+  - Unisys - AI Engineer, Generative AI & LLMs (Milton Keynes, UK; 2-4 yrs; holds UK sponsor licence). Posted 2026-11-26. https://huntukvisasponsors.com/job/ai-engineer-generative-ai-llms-g5q8jpb2rnef
+- Stretch / later: Veracode AI Security Engineer (US remote, 3+ yrs, posted 2026-12-05); Anthropic Red Team Engineer, Safeguards (SF/NYC, posted 2026-12-04); agent harness engineer, global e-commerce, Shanghai via Randstad (3+ yrs).
+- Not open to me: Handshake AI Red Teamer (US only); Mercor red-team/agent contracts (US/EU only); ML6 Junior AI Engineer (no sponsorship, already known).
+- Salary targets (early career, MSc): Shanghai CNY 350-450k/yr (Suzhou ~10-20% lower); Singapore SGD 6,000-7,500/month; Germany/NL EUR 55-70k (Blue Card floor for recent grads EUR 45,934); UK at or above GBP 54,700 sponsor threshold for SOC 2134.
+
 ## 2026-11-27
 
 ### ASML careers (asml.com/en/careers)

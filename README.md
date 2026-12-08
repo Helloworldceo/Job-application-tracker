@@ -25,4 +25,4 @@ Everything about my job search in one place, so any new session can pick up wher
 - **ASML:** Candidate Home on ASML Workday — https://asml.wd3.myworkdayjobs.com/en-US/ASMLEXT1/userHome (signed in as davidabdisa40@gmail.com)
 - **Askable, rustLabs and others:** Gmail inbox (davidabdisa40@gmail.com)
 
-Last updated: 2026-11-27
+Last updated: 2026-12-08
