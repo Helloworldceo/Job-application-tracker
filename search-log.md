@@ -2,6 +2,15 @@
 
 Newest first. Add a dated entry after every search session.
 
+## 2026-12-09 (Suzhou, round 2)
+- New leads (not applied yet):
+  - GE Vernova - Site AI Partner (Lean Manufacturing), Suzhou. 3+ yrs industrial AI/ML, BSc/MSc CS, strong English, SQL, SAP/MES. Posted 2026-08-19, no end date. https://careers.gevernova.com/site-ai-partner/job/R5041370
+  - 研行(苏州)工业科技 Yanxing - AI工程师, Xiangcheng. 15-20k, 1-3 yrs, BSc+; agent systems, RAG, prompts for equipment manufacturing. Updated Sept (may be stale). https://www.liepin.com/job/1985296805.shtml
+  - 飞依诺 Vinno (medical ultrasound) - AI工程师(大模型方向), SIP. 15-22k x13, 2-5 yrs, Master's; mostly computer vision + RAG/agents. Updated Nov 25. https://www.liepin.com/job/1984990635.shtml
+  - 汇思人力 (agency) - AI智能体开发工程师, Huqiu. 20-30k, 3-5 yrs; manufacturing agents, RAG. https://www.liepin.com/a/79723479.shtml
+  - 创智汇能 (via recruiter) - AI应用开发工程师 (HR/admin AI, Feishu), Xiangcheng. 20-30k x14, 3-5 yrs. https://www.liepin.com/a/79610439.shtml
+- Not a fit / closed: Zoom AI Software Engineer Jiangsu (5+ yrs, LLM training); Jabil industrial AI expert (5+ yrs); PatSnap AI team lead (5+ yrs); Careray AI SWE and headhunter AI app dev (paused); Bosch AI/Agent Engineer_ME (expired Aug, no sponsorship); Rongke storage (Dalian); Randstad Suzhou list has no other AI/energy roles.
+
 ## 2026-12-09 (Suzhou: AI, software, new energy)
 - New leads (not applied yet):
   - Randstad client - AI Agent Engineer (AI Agent 工程师), Suzhou. CNY 350-500k/yr, 3+ yrs, 3+ production agents, Dify/Coze/n8n, RAG, tool calling, MCP a plus. Posted 2026-11-26, closes 2027-02-23. Recruiter: kailing.guan@cn.randstad.com. https://www.randstad.cn/en/jobs/ai-agent-gong-cheng-shi_suzhou_90M0154464_20459_CN/
