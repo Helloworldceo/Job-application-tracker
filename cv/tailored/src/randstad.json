@@ -1,0 +1,34 @@
+{
+ "headline": "AI Agent Engineer · LLM Agents, RAG, Tool Calling, Workflow Automation",
+ "summary": "AI agent engineer (MSc Software Engineering, USTC) who builds LLM agents end to end: multi-agent workflows in Dify and LangGraph, RAG with vector databases and evaluation, tool calling and MCP-style integrations, and FastAPI services in Docker. Thesis: a Dify-based multi-agent decision-support system. Pre-sales experience explaining technical solutions to B2B executives. Based in Suzhou; English and Chinese; available immediately.",
+ "star_bullets": [
+  "Pre-sales technical support for EV charging and energy storage: presented solutions and customised designs to CEOs, CTOs and government officials.",
+  "Translated customer needs into system designs spanning chargers, storage, microgrids, edge computing and cloud platforms."
+ ],
+ "projects": [
+  "iams",
+  "rag",
+  "email",
+  "sql",
+  "redteam",
+  "maze"
+ ],
+ "skills": [
+  [
+   "AI agents",
+   "Dify · LangChain · LangGraph · tool / function calling · MCP · n8n-style workflows · multi-agent orchestration"
+  ],
+  [
+   "LLM & RAG",
+   "RAG · ChromaDB · RAGAS · LangSmith · prompt engineering · OpenAI, Anthropic, DeepSeek, Qwen APIs"
+  ],
+  [
+   "Backend",
+   "Python · FastAPI · Spring Boot · Node.js · PostgreSQL · Redis · Docker · Linux"
+  ],
+  [
+   "Security",
+   "LLM red-teaming · prompt-injection testing · guardrails"
+  ]
+ ]
+}
