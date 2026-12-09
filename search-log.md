@@ -2,6 +2,15 @@
 
 Newest first. Add a dated entry after every search session.
 
+## 2026-12-09 (Suzhou: AI, software, new energy)
+- New leads (not applied yet):
+  - Randstad client - AI Agent Engineer (AI Agent 工程师), Suzhou. CNY 350-500k/yr, 3+ yrs, 3+ production agents, Dify/Coze/n8n, RAG, tool calling, MCP a plus. Posted 2026-11-26, closes 2027-02-23. Recruiter: kailing.guan@cn.randstad.com. https://www.randstad.cn/en/jobs/ai-agent-gong-cheng-shi_suzhou_90M0154464_20459_CN/
+  - 思必驰 AISpeech - NLP大模型研发工程师, Suzhou SIP. 20-35k x14, 1-3 yrs, Master's; LLM training/instruction tuning/RLHF. Open (Liepin). https://www.liepin.com/job/1970773885.shtml
+  - 鸿合新能源 Hongker New Energy - 解决方案工程师 (storage), Suzhou Huqiu. 18-28k, 3-5 yrs; storage sizing, feasibility, bids, pre-sales. Open but updated ~May. https://www.liepin.com/job/1965944673.shtml
+  - Growatt (Shenzhen) campus recruitment email HR-T@growatt.com (2026 grads) - email draft prepared.
+- Checked, not a fit: Microsoft Suzhou only has Senior SWE (IC3 Data Platform); Randstad automotive-electronics support/application roles (embedded C/AUTOSAR); TCL Zhonghuan overseas CS (India, 3+ yrs); Xiyi Medical AI workflow + headhunter 出海 solution roles (paused); Rongke storage (Dalian, not Suzhou).
+- Canadian Solar/CSI Solar (Suzhou HQ): only US/remote solution roles found online; check csisolar careers / Liepin when logged in.
+
 ## 2026-12-08 (energy: overseas storage / EV-charging pre-sales, energy + AI)
 - Shortlist (not applied yet):
   - NTU Singapore (ERI@N) - Research Engineer II, Agentic AI for Energy Systems. Singapore. 3-5 yrs SWE incl. shipped LLM apps; LLM agents, RAG, evals; energy domain a plus. Posted 2026-11-25. Exact match to IAMS thesis. https://jobrxiv.org/job/research-engineer-ii-ai-engineering-agentic-ai-for-energy-systems/
